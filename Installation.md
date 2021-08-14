@@ -1,7 +1,6 @@
 Install ds4drv
 
 ```bash
-$ sudo apt install python3.8
 $ git clone https://github.com/naoki-mizuno/ds4drv --branch devel
 $ cd ds4drv
 $ mkdir -p ~/.local/lib/python2.7/site-packages
