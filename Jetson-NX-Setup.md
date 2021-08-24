@@ -37,9 +37,14 @@ Replace:
 
 # Udev Rules Setup
 
-Open `/etc/udev/rules.d/99-vesc.rules` and paste in the following: 
+Create `/etc/udev/rules.d/99-vesc.rules` and paste in the following: 
 ```
 KERNEL=="ttyACM[0-9]*", ACTION=="add", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="5740", MODE="0666", GROUP="dialout", SYMLINK+="sensors/vesc"
+```
+
+Create `/etc/udev/rules.d/99-rplidar.rules` and paste in the following: 
+```
+KERNEL=="ttyUSB[0-9]*", ACTION=="add", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE="0666", GROUP="dialout", SYMLINK+="sensors/rplidar"
 ```
 
 Activate the rules by running
