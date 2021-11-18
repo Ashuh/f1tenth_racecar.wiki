@@ -53,6 +53,13 @@ $ sudo ​udevadm control --reload-rules
 $ sudo udevadm trigger​
 ```
 
+## Overclocking 
+
+```
+sudo bash
+for i in /sys/devices/system/cpu/cpu*/cpufreq/scaling_max_freq; do echo 1907200 > $i; done
+```
+
 # References
 https://f1tenth.readthedocs.io/en/latest/getting_started/software_setup/optional_software_nx.html#configuring-wifi-and-ssh
 https://f1tenth.readthedocs.io/en/latest/getting_started/software_setup/software_advance.html#doc-software-advance
